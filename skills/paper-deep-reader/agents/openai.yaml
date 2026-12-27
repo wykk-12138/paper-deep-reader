@@ -1,0 +1,4 @@
+interface:
+  display_name: "论文精读与选题分析"
+  short_description: "还原论文选题与方法来源，逐项核对实验，并检索未来方向的相近工作"
+  default_prompt: "请用 $paper-deep-reader 精读这篇论文，解释研究问题、方法来源和实验证据，并查找与未来方向最接近的工作。"
